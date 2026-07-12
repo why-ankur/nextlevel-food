@@ -19,7 +19,6 @@ Discover, create, and share delicious recipes with the world! Built with **Next.
 
 - **Frontend**: Next.js, Tailwind CSS 🖌️
 - **Database**: SQLite 📂
-- **Deployment**: Vercel 🚀
 
 ---
 
