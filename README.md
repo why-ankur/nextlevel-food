@@ -2,10 +2,6 @@
 
 Discover, create, and share delicious recipes with the world! Built with **Next.js**, this app offers an intuitive and modern platform for food enthusiasts to explore and showcase their culinary creations. 🌍✨
 
-## 🌟 Live Demo
-
-Check out the live version of the app here: [Foodie App](https://foodie-app-three.vercel.app/) 🔗
-
 ---
 
 ## 🚀 Features
